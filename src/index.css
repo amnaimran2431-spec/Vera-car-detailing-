@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-obsidian: #070708;
+  --color-charcoal: #111114;
+  --color-charcoal-elevated: #17171b;
+  --color-gold: #d4af37;
+  --color-gold-light: #e9cc6e;
+  --color-gold-dark: #9c7b1e;
+  --color-ivory: #f4f1ea;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #070708;
+    color: #f4f1ea;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Luxury metallic gold text shimmer */
+.text-gold-gradient {
+  background: linear-gradient(115deg, #b88c24 0%, #f5df96 35%, #d4af37 65%, #f5df96 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes gold-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gold-shimmer {
+  animation: gold-shimmer 7s ease-in-out infinite;
+}
+
+/* Subtle ambient studio floating dust motes */
+@keyframes float-particle {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translate3d(8px, -18px, 0);
+    opacity: 0.6;
+  }
+}
+
+.studio-particle {
+  animation: float-particle var(--duration, 8s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-gold-shimmer,
+  .studio-particle {
+    animation: none !important;
+  }
+}

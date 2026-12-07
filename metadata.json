@@ -1,0 +1,6 @@
+{
+  "name": "Vera Detailing Studio",
+  "description": "Luxury automotive detailing, ceramic coating, paint correction, and interior restoration studio in Samanabad Town, Lahore, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
