@@ -1,3 +1,10 @@
+import heroStudioImg from '../assets/images/hero_luxury_studio_1796659546144.jpg';
+import aboutWorkshopImg from '../assets/images/about_detailing_workshop_1796659547030.jpg';
+import ceramicBeadingImg from '../assets/images/service_ceramic_coating_1796659548118.jpg';
+import interiorLuxuryImg from '../assets/images/service_interior_luxury_1796659548064.jpg';
+import paintCorrectionImg from '../assets/images/service_paint_correction_1796659548974.jpg';
+import mirrorFinishImg from '../assets/images/transformation_mirror_finish_1796659548626.jpg';
+
 export const STUDIO_INFO = {
   brandName: 'Vera Detailing Studio',
   phoneDisplay: '0323 7888979418',
@@ -16,12 +23,12 @@ export function buildWhatsAppUrl(message: string): string {
 }
 
 export const STUDIO_IMAGES = {
-  heroStudio: '/src/assets/images/hero_luxury_studio_1796659546144.jpg',
-  aboutWorkshop: '/src/assets/images/about_detailing_workshop_1796659547030.jpg',
-  ceramicBeading: '/src/assets/images/service_ceramic_coating_1796659548118.jpg',
-  interiorLuxury: '/src/assets/images/service_interior_luxury_1796659548064.jpg',
-  paintCorrection: '/src/assets/images/service_paint_correction_1796659548974.jpg',
-  mirrorFinish: '/src/assets/images/transformation_mirror_finish_1796659548626.jpg',
+  heroStudio: heroStudioImg,
+  aboutWorkshop: aboutWorkshopImg,
+  ceramicBeading: ceramicBeadingImg,
+  interiorLuxury: interiorLuxuryImg,
+  paintCorrection: paintCorrectionImg,
+  mirrorFinish: mirrorFinishImg,
 } as const;
 
 export interface ServiceItem {
