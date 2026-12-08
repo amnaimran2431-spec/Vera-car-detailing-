@@ -32,17 +32,17 @@ export function ServicesSection({
   return (
     <section
       id="services"
-      className="relative border-t border-white/10 bg-[#070708] py-20 sm:py-28"
+      className="relative border-t border-white/10 bg-[#050506] py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium tracking-[0.2em] text-[#D4AF37] uppercase">
+            <p className="text-xs font-semibold tracking-[0.2em] text-[#FF2E38] uppercase">
               Our Craftsmanship <span className="mx-2 text-white/30">·</span> 8 Specialized Treatments
             </p>
             <h2
-              className="mt-3 font-display text-3xl font-semibold leading-[1.08] tracking-tight text-[#F4F1EA] sm:text-5xl"
+              className="mt-3 font-display text-3xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl"
               style={{ textWrap: 'balance' }}
             >
               Our Premium Services
@@ -57,7 +57,7 @@ export function ServicesSection({
             <div
               role="group"
               aria-label="Filter services by category"
-              className="flex flex-wrap items-center gap-1 rounded-lg border border-white/10 bg-[#111114] p-1"
+              className="flex flex-wrap items-center gap-1 rounded-lg border border-white/10 bg-[#0E0E11] p-1"
             >
               {FILTERS.map((filter) => (
                 <button
@@ -66,8 +66,8 @@ export function ServicesSection({
                   onClick={() => setActiveFilter(filter)}
                   className={`min-h-[36px] rounded-md px-3.5 py-1.5 text-xs font-medium tracking-wide transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                     activeFilter === filter
-                      ? 'bg-[#D4AF37] text-[#070708] font-semibold'
-                      : 'text-[#A1A1AA] hover:text-[#F4F1EA]'
+                      ? 'bg-[#E11D24] text-white font-semibold'
+                      : 'text-[#A1A1AA] hover:text-white'
                   }`}
                 >
                   {filter === 'All' ? 'All Services' : filter}
@@ -81,8 +81,8 @@ export function ServicesSection({
               onClick={() => setIsEditingPrices((prev) => !prev)}
               className={`inline-flex min-h-[44px] items-center gap-2 rounded-md border px-4 py-2 text-xs font-medium tracking-wide transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 isEditingPrices
-                  ? 'border-[#D4AF37] bg-[#D4AF37]/15 text-[#E9CC6E]'
-                  : 'border-white/15 bg-[#111114] text-[#D4D0C8] hover:border-[#D4AF37]/50 hover:text-[#E9CC6E]'
+                  ? 'border-[#E11D24] bg-[#E11D24]/15 text-[#FF4750]'
+                  : 'border-white/15 bg-[#0E0E11] text-[#D4D4D8] hover:border-[#E11D24]/60 hover:text-white'
               }`}
             >
               {isEditingPrices ? (
@@ -102,14 +102,14 @@ export function ServicesSection({
 
         {/* Owner Price Editing Notice Bar */}
         {isEditingPrices && (
-          <div className="mt-6 flex flex-col justify-between gap-3 rounded-lg border border-[#D4AF37]/30 bg-[#13120E] px-4 py-3 sm:flex-row sm:items-center">
-            <p className="text-xs leading-relaxed text-[#E9CC6E]">
+          <div className="mt-6 flex flex-col justify-between gap-3 rounded-lg border border-[#E11D24]/35 bg-[#140B0C] px-4 py-3 sm:flex-row sm:items-center">
+            <p className="text-xs leading-relaxed text-[#FCA5A5]">
               Studio Owner Mode: Enter your custom rates (e.g. PKR 18,000 or Starting PKR 25,000). Changes save automatically to this browser.
             </p>
             <button
               type="button"
               onClick={onResetPrices}
-              className="inline-flex items-center gap-1.5 self-start text-xs font-medium text-[#D4D0C8] underline-offset-4 hover:text-[#F4F1EA] hover:underline sm:self-auto cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 self-start text-xs font-medium text-[#E4E4E7] underline-offset-4 hover:text-white hover:underline sm:self-auto cursor-pointer whitespace-nowrap"
             >
               <RotateCcw className="h-3.5 w-3.5" />
               Reset to Inspection Quotes
@@ -132,7 +132,7 @@ export function ServicesSection({
                   delay: Math.min(index * 0.05, 0.25),
                   ease: [0.16, 1, 0.3, 1],
                 }}
-                className="group flex flex-col overflow-hidden rounded-lg border border-white/10 bg-[#111114] transition-all duration-300 hover:border-[#D4AF37]/45 hover:shadow-[0_20px_50px_rgba(0,0,0,0.65)]"
+                className="group flex flex-col overflow-hidden rounded-lg border border-white/10 bg-[#0E0E11] transition-all duration-300 hover:border-[#E11D24]/55 hover:shadow-[0_20px_50px_rgba(0,0,0,0.75)]"
               >
                 {/* Image Frame */}
                 <div className="relative aspect-[4/3] w-full overflow-hidden">
@@ -144,21 +144,21 @@ export function ServicesSection({
                       service.imagePosition || 'object-center'
                     } transition-transform duration-700 group-hover:scale-105`}
                   />
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#111114] via-[#111114]/20 to-transparent" />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0E0E11] via-[#0E0E11]/20 to-transparent" />
                 </div>
 
                 {/* Card Content */}
                 <div className="flex flex-1 flex-col justify-between p-5">
                   <div>
                     <div className="flex items-center gap-2 text-xs text-[#A1A1AA]">
-                      <span className="font-mono text-[#D4AF37] tabular-nums">
+                      <span className="font-mono font-semibold text-[#FF2E38] tabular-nums">
                         {service.index}
                       </span>
                       <span aria-hidden="true">·</span>
                       <span>{service.category}</span>
                     </div>
 
-                    <h3 className="mt-2 font-display text-2xl font-semibold tracking-tight text-[#F4F1EA] transition-colors group-hover:text-[#E9CC6E]">
+                    <h3 className="mt-2 font-display text-xl font-bold tracking-tight text-white transition-colors group-hover:text-[#FF3B44]">
                       {service.name}
                     </h3>
 
@@ -180,10 +180,10 @@ export function ServicesSection({
                           onChange={(e) => onUpdatePrice(service.id, e.target.value)}
                           aria-label={`Price for ${service.name}`}
                           placeholder="e.g. PKR 15,000"
-                          className="w-36 rounded border border-[#D4AF37]/50 bg-[#070708] px-2.5 py-1 text-right font-mono text-xs text-[#E9CC6E] focus:border-[#E9CC6E] focus:outline-none"
+                          className="w-36 rounded border border-[#E11D24]/60 bg-[#050506] px-2.5 py-1 text-right font-mono text-xs text-[#FF4750] focus:border-[#FF3B44] focus:outline-none"
                         />
                       ) : (
-                        <span className="font-mono text-xs font-medium text-[#E9CC6E] tabular-nums">
+                        <span className="font-mono text-xs font-medium text-[#FF4750] tabular-nums">
                           {currentPrice || 'Upon Inspection'}
                         </span>
                       )}
@@ -192,7 +192,7 @@ export function ServicesSection({
                     <button
                       type="button"
                       onClick={() => onExploreService(service)}
-                      className="inline-flex min-h-[42px] w-full items-center justify-between rounded-md border border-white/15 bg-white/[0.03] px-4 py-2.5 text-xs font-semibold tracking-[0.12em] text-[#F4F1EA] uppercase transition-all duration-200 hover:border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#070708] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+                      className="inline-flex min-h-[42px] w-full items-center justify-between rounded-md border border-white/15 bg-white/[0.03] px-4 py-2.5 text-xs font-semibold tracking-[0.12em] text-white uppercase transition-all duration-200 hover:border-[#E11D24] hover:bg-[#E11D24] hover:text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E11D24]"
                     >
                       <span>Explore Service</span>
                       <ArrowUpRight className="h-4 w-4 shrink-0" />

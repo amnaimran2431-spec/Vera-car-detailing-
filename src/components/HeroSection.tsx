@@ -20,35 +20,35 @@ export function HeroSection({ onBookClick }: HeroSectionProps) {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen flex-col justify-end overflow-hidden bg-[#070708] pt-24"
+      className="relative flex min-h-screen flex-col justify-end overflow-hidden bg-[#050506] pt-24"
     >
       {/* Full-Screen Cinematic Automotive Studio Backdrop */}
       <div className="absolute inset-0 z-0">
         <StudioImage
           src={STUDIO_IMAGES.heroStudio}
-          alt="Obsidian black luxury supercar parked under architectural hexagonal LED studio lights at Vera Detailing Studio"
+          alt="Luxury sports car parked inside Vera Car Detailing Studio under architectural LED studio lights"
           loading="eager"
           className="h-full w-full"
           imgClassName="scale-[1.03] object-cover object-center transition-transform duration-1000"
         />
-        {/* Measured Cinematic Scrims for WCAG Contrast */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#070708] via-[#070708]/60 to-[#070708]/55" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#070708]/90 via-[#070708]/45 to-transparent" />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_75%_40%,rgba(212,175,55,0.12),transparent_60%)]" />
+        {/* Measured Obsidian + Crimson Studio Rim Lighting Scrims */}
+        <div className="absolute inset-0 bg-gradient-to-t from-[#050506] via-[#050506]/65 to-[#050506]/55" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#050506]/92 via-[#050506]/50 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_72%_42%,rgba(225,29,36,0.22),transparent_60%)]" />
       </div>
 
-      {/* Subtle Ambient Gold Studio Particles */}
+      {/* Subtle Crimson Ambient Particles */}
       <div className="pointer-events-none absolute inset-0 z-10 overflow-hidden" aria-hidden="true">
         {PARTICLES.map((particle, idx) => (
           <span
             key={idx}
-            className="studio-particle absolute rounded-full bg-[#E9CC6E]"
+            className="studio-particle absolute rounded-full bg-[#FF3B44]"
             style={{
               left: particle.left,
               top: particle.top,
               width: `${particle.size}px`,
               height: `${particle.size}px`,
-              boxShadow: '0 0 12px rgba(212, 175, 55, 0.7)',
+              boxShadow: '0 0 12px rgba(225, 29, 36, 0.75)',
               ['--duration' as string]: particle.duration,
               ['--delay' as string]: particle.delay,
             }}
@@ -64,21 +64,26 @@ export function HeroSection({ onBookClick }: HeroSectionProps) {
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           className="max-w-3xl"
         >
-          <p className="mb-4 text-xs font-medium tracking-[0.2em] text-[#E9CC6E] uppercase sm:text-sm">
-            {STUDIO_INFO.shortLocation} <span className="mx-2 text-white/30">·</span> Bespoke Automotive Care
-          </p>
+          {/* Separated Brand Intro matching screenshot composition */}
+          <div className="mb-4 flex flex-wrap items-center gap-3 text-xs font-semibold tracking-[0.22em] uppercase sm:text-sm">
+            <span className="text-[#FF2E38]">VERA</span>
+            <span className="text-white/30" aria-hidden="true">·</span>
+            <span className="text-white">CAR DETAILING STUDIO</span>
+            <span className="text-white/30" aria-hidden="true">·</span>
+            <span className="text-[#A1A1AA]">{STUDIO_INFO.shortLocation}</span>
+          </div>
 
           <h1
-            className="font-display text-4xl font-semibold leading-[1.04] tracking-tight text-[#F4F1EA] sm:text-6xl lg:text-[4.25rem]"
+            className="font-display text-4xl font-bold leading-[1.03] tracking-tight text-white sm:text-6xl lg:text-[4.35rem]"
             style={{ textWrap: 'balance' }}
           >
             PERFECTION IN{' '}
-            <span className="text-gold-gradient animate-gold-shimmer">
+            <span className="text-crimson-gradient animate-crimson-shimmer">
               EVERY DETAIL.
             </span>
           </h1>
 
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#D4D0C8] sm:text-lg">
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#D4D4D8] sm:text-lg">
             Experience premium automotive detailing, protection and transformation at Vera Detailing Studio.
           </p>
 
@@ -86,7 +91,7 @@ export function HeroSection({ onBookClick }: HeroSectionProps) {
             <button
               type="button"
               onClick={onBookClick}
-              className="group inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-md bg-gradient-to-r from-[#C69B2B] via-[#E9CC6E] to-[#C69B2B] bg-[length:200%_auto] px-7 py-3.5 text-xs font-semibold tracking-[0.14em] text-[#070708] uppercase transition-all duration-200 hover:bg-right hover:shadow-[0_0_28px_rgba(212,175,55,0.4)] active:scale-[0.98] whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5DF96]"
+              className="group inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-md bg-[#E11D24] px-7 py-3.5 text-xs font-semibold tracking-[0.14em] text-white uppercase transition-all duration-200 hover:bg-[#FF2E38] hover:shadow-[0_0_28px_rgba(225,29,36,0.5)] active:scale-[0.98] whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF3B44]"
             >
               <CalendarCheck className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5" />
               BOOK YOUR DETAILING
@@ -94,7 +99,7 @@ export function HeroSection({ onBookClick }: HeroSectionProps) {
 
             <a
               href="#services"
-              className="group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md border border-white/20 bg-white/[0.04] px-7 py-3.5 text-xs font-semibold tracking-[0.14em] text-[#F4F1EA] uppercase backdrop-blur-md transition-all duration-200 hover:border-[#D4AF37]/60 hover:bg-white/[0.08] hover:text-[#E9CC6E] whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+              className="group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md bg-white px-7 py-3.5 text-xs font-semibold tracking-[0.14em] text-[#050506] uppercase transition-all duration-200 hover:bg-[#F4F4F5] hover:shadow-[0_0_24px_rgba(255,255,255,0.2)] whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               EXPLORE OUR SERVICES
               <ArrowDownRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
@@ -102,18 +107,18 @@ export function HeroSection({ onBookClick }: HeroSectionProps) {
           </div>
         </motion.div>
 
-        {/* Full-Width Architectural Studio Strip Below Hero Content */}
+        {/* Full-Width Studio Architectural Strip */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.75, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-          className="mt-12 grid grid-cols-2 divide-y divide-white/10 border-t border-white/15 bg-[#0B0B0E]/75 backdrop-blur-md sm:grid-cols-4 sm:divide-x sm:divide-y-0"
+          className="mt-12 grid grid-cols-2 divide-y divide-white/10 border-t border-[#E11D24]/40 bg-[#0A0A0D]/80 backdrop-blur-md sm:grid-cols-4 sm:divide-x sm:divide-y-0"
         >
           <div className="px-4 py-4 sm:px-6">
             <p className="text-[11px] font-medium tracking-[0.14em] text-[#A1A1AA] uppercase">
               Studio Location
             </p>
-            <p className="mt-1 text-sm font-medium text-[#F4F1EA]">
+            <p className="mt-1 text-sm font-medium text-white">
               Main Road, Samanabad
             </p>
           </div>
@@ -121,7 +126,7 @@ export function HeroSection({ onBookClick }: HeroSectionProps) {
             <p className="text-[11px] font-medium tracking-[0.14em] text-[#A1A1AA] uppercase">
               Protection Standard
             </p>
-            <p className="mt-1 text-sm font-medium text-[#F4F1EA]">
+            <p className="mt-1 text-sm font-medium text-white">
               9H Nano-Ceramic &amp; Film
             </p>
           </div>
@@ -129,7 +134,7 @@ export function HeroSection({ onBookClick }: HeroSectionProps) {
             <p className="text-[11px] font-medium tracking-[0.14em] text-[#A1A1AA] uppercase">
               Optical Lighting
             </p>
-            <p className="mt-1 text-sm font-medium text-[#F4F1EA]">
+            <p className="mt-1 text-sm font-medium text-white">
               Calibrated Correction Bays
             </p>
           </div>
@@ -139,7 +144,7 @@ export function HeroSection({ onBookClick }: HeroSectionProps) {
             </p>
             <a
               href={STUDIO_INFO.phoneHref}
-              className="mt-1 inline-block font-mono text-sm font-medium text-[#E9CC6E] tabular-nums transition-colors hover:text-[#F5DF96]"
+              className="mt-1 inline-block font-mono text-sm font-medium text-[#FF3B44] tabular-nums transition-colors hover:text-white"
             >
               {STUDIO_INFO.phoneDisplay}
             </a>

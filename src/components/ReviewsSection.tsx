@@ -17,15 +17,15 @@ export function ReviewsSection({
   const [isEditing, setIsEditing] = useState(false);
 
   return (
-    <section className="relative border-t border-white/10 bg-[#070708] py-20 sm:py-28">
+    <section className="relative border-t border-white/10 bg-[#050506] py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium tracking-[0.2em] text-[#D4AF37] uppercase">
+            <p className="text-xs font-semibold tracking-[0.2em] text-[#FF2E38] uppercase">
               Client Testimonials <span className="mx-2 text-white/30">·</span> Sample Placeholders
             </p>
             <h2
-              className="mt-3 font-display text-3xl font-semibold leading-[1.08] tracking-tight text-[#F4F1EA] sm:text-5xl"
+              className="mt-3 font-display text-3xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl"
               style={{ textWrap: 'balance' }}
             >
               Client Impressions
@@ -40,7 +40,7 @@ export function ReviewsSection({
               <button
                 type="button"
                 onClick={onResetReviews}
-                className="inline-flex min-h-[42px] items-center gap-2 rounded-md border border-white/15 bg-[#111114] px-4 py-2 text-xs font-medium text-[#D4D0C8] transition-colors hover:border-white/30 hover:text-[#F4F1EA] cursor-pointer"
+                className="inline-flex min-h-[42px] items-center gap-2 rounded-md border border-white/15 bg-[#0E0E11] px-4 py-2 text-xs font-medium text-[#D4D4D8] transition-colors hover:border-white/30 hover:text-white cursor-pointer"
               >
                 <RotateCcw className="h-3.5 w-3.5" />
                 Reset Samples
@@ -51,8 +51,8 @@ export function ReviewsSection({
               onClick={() => setIsEditing((prev) => !prev)}
               className={`inline-flex min-h-[42px] items-center gap-2 rounded-md border px-4 py-2 text-xs font-medium tracking-wide transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 isEditing
-                  ? 'border-[#D4AF37] bg-[#D4AF37]/15 text-[#E9CC6E]'
-                  : 'border-white/15 bg-[#111114] text-[#D4D0C8] hover:border-[#D4AF37]/50 hover:text-[#E9CC6E]'
+                  ? 'border-[#E11D24] bg-[#E11D24]/15 text-[#FF4750]'
+                  : 'border-white/15 bg-[#0E0E11] text-[#D4D4D8] hover:border-[#E11D24]/60 hover:text-white'
               }`}
             >
               {isEditing ? (
@@ -78,11 +78,11 @@ export function ReviewsSection({
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.5, delay: idx * 0.08 }}
-              className="flex flex-col justify-between rounded-lg border border-white/10 bg-[#111114] p-6"
+              className="flex flex-col justify-between rounded-lg border border-white/10 bg-[#0E0E11] p-6"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <Quote className="h-5 w-5 text-[#D4AF37]/75" aria-hidden="true" />
+                  <Quote className="h-5 w-5 text-[#E11D24]/85" aria-hidden="true" />
                   <span className="text-[11px] font-medium tracking-[0.12em] text-[#8E8E98] uppercase">
                     Editable Sample
                   </span>
@@ -100,7 +100,7 @@ export function ReviewsSection({
                         onChange={(e) =>
                           onUpdateReview(review.id, { quote: e.target.value })
                         }
-                        className="w-full rounded border border-white/15 bg-[#070708] p-2.5 text-sm leading-relaxed text-[#F4F1EA] focus:border-[#D4AF37] focus:outline-none"
+                        className="w-full rounded border border-white/15 bg-[#050506] p-2.5 text-sm leading-relaxed text-white focus:border-[#E11D24] focus:outline-none"
                       />
                     </label>
                     <label className="block">
@@ -113,7 +113,7 @@ export function ReviewsSection({
                         onChange={(e) =>
                           onUpdateReview(review.id, { authorLabel: e.target.value })
                         }
-                        className="w-full rounded border border-white/15 bg-[#070708] px-2.5 py-1.5 text-xs text-[#F4F1EA] focus:border-[#D4AF37] focus:outline-none"
+                        className="w-full rounded border border-white/15 bg-[#050506] px-2.5 py-1.5 text-xs text-white focus:border-[#E11D24] focus:outline-none"
                       />
                     </label>
                     <label className="block">
@@ -126,12 +126,12 @@ export function ReviewsSection({
                         onChange={(e) =>
                           onUpdateReview(review.id, { vehicleLabel: e.target.value })
                         }
-                        className="w-full rounded border border-white/15 bg-[#070708] px-2.5 py-1.5 text-xs text-[#F4F1EA] focus:border-[#D4AF37] focus:outline-none"
+                        className="w-full rounded border border-white/15 bg-[#050506] px-2.5 py-1.5 text-xs text-white focus:border-[#E11D24] focus:outline-none"
                       />
                     </label>
                   </div>
                 ) : (
-                  <blockquote className="mt-5 text-sm leading-relaxed text-[#D4D0C8] sm:text-base">
+                  <blockquote className="mt-5 text-sm leading-relaxed text-[#D4D4D8] sm:text-base">
                     &ldquo;{review.quote}&rdquo;
                   </blockquote>
                 )}
@@ -139,7 +139,7 @@ export function ReviewsSection({
 
               {!isEditing && (
                 <div className="mt-6 border-t border-white/10 pt-4">
-                  <p className="text-sm font-semibold text-[#F4F1EA]">
+                  <p className="text-sm font-semibold text-white">
                     {review.authorLabel}
                   </p>
                   <p className="mt-0.5 text-xs text-[#A1A1AA]">

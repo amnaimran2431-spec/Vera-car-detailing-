@@ -138,7 +138,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#070708] text-[#F4F1EA]">
+    <div className="min-h-screen bg-[#050506] text-white">
       <Navbar onBookClick={() => openBooking()} />
 
       <main>

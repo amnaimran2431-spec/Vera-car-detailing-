@@ -14,18 +14,18 @@ export function Footer({ onSelectService }: FooterProps) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/10 bg-[#050506] text-[#A1A1AA]">
+    <footer className="border-t border-white/10 bg-[#030304] text-[#A1A1AA]">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           {/* Brand Column */}
           <div className="md:col-span-4">
             <a
               href="#home"
-              className="inline-flex items-center gap-2.5 text-[#F4F1EA]"
+              className="inline-flex items-center gap-3 text-white"
             >
               <svg
-                width="24"
-                height="24"
+                width="28"
+                height="28"
                 viewBox="0 0 64 64"
                 fill="none"
                 aria-hidden="true"
@@ -36,17 +36,21 @@ export function Footer({ onSelectService }: FooterProps) {
                   width="60"
                   height="60"
                   rx="12"
-                  stroke="#D4AF37"
-                  strokeWidth="2"
-                  strokeOpacity="0.8"
+                  stroke="#E11D24"
+                  strokeWidth="2.5"
                 />
                 <path
                   d="M18 19L32 47L46 19H39.5L32 34.8L24.5 19H18Z"
-                  fill="#D4AF37"
+                  fill="#E11D24"
                 />
               </svg>
-              <span className="font-display text-xl font-semibold tracking-[0.14em] uppercase">
-                {STUDIO_INFO.brandName}
+              <span className="flex flex-col leading-none">
+                <span className="font-display text-xl font-extrabold tracking-[0.18em] text-[#FF2E38] uppercase">
+                  VERA
+                </span>
+                <span className="mt-0.5 text-[10px] font-semibold tracking-[0.26em] text-white uppercase">
+                  CAR DETAILING STUDIO
+                </span>
               </span>
             </a>
 
@@ -63,14 +67,14 @@ export function Footer({ onSelectService }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp Vera Detailing Studio"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 bg-[#111114] text-[#D4D0C8] transition-colors hover:border-[#D4AF37] hover:text-[#E9CC6E]"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 bg-[#0E0E11] text-[#D4D4D8] transition-colors hover:border-[#E11D24] hover:text-[#FF3B44]"
               >
                 <MessageCircle className="h-4 w-4" />
               </a>
               <a
                 href={STUDIO_INFO.phoneHref}
                 aria-label="Call Vera Detailing Studio"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 bg-[#111114] text-[#D4D0C8] transition-colors hover:border-[#D4AF37] hover:text-[#E9CC6E]"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 bg-[#0E0E11] text-[#D4D4D8] transition-colors hover:border-[#E11D24] hover:text-[#FF3B44]"
               >
                 <Phone className="h-4 w-4" />
               </a>
@@ -79,7 +83,7 @@ export function Footer({ onSelectService }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Vera Detailing Studio on Google Maps"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 bg-[#111114] text-[#D4D0C8] transition-colors hover:border-[#D4AF37] hover:text-[#E9CC6E]"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 bg-[#0E0E11] text-[#D4D4D8] transition-colors hover:border-[#E11D24] hover:text-[#FF3B44]"
               >
                 <MapPin className="h-4 w-4" />
               </a>
@@ -88,7 +92,7 @@ export function Footer({ onSelectService }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 bg-[#111114] text-[#D4D0C8] transition-colors hover:border-[#D4AF37] hover:text-[#E9CC6E]"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 bg-[#0E0E11] text-[#D4D4D8] transition-colors hover:border-[#E11D24] hover:text-[#FF3B44]"
               >
                 <Instagram className="h-4 w-4" />
               </a>
@@ -97,32 +101,32 @@ export function Footer({ onSelectService }: FooterProps) {
 
           {/* Quick Navigation */}
           <div className="md:col-span-2">
-            <h3 className="text-xs font-semibold tracking-[0.16em] text-[#F4F1EA] uppercase">
+            <h3 className="text-xs font-semibold tracking-[0.16em] text-white uppercase">
               Navigation
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>
-                <a href="#home" className="transition-colors hover:text-[#E9CC6E]">
+                <a href="#home" className="transition-colors hover:text-[#FF3B44]">
                   Home
                 </a>
               </li>
               <li>
-                <a href="#about" className="transition-colors hover:text-[#E9CC6E]">
+                <a href="#about" className="transition-colors hover:text-[#FF3B44]">
                   About Us
                 </a>
               </li>
               <li>
-                <a href="#services" className="transition-colors hover:text-[#E9CC6E]">
+                <a href="#services" className="transition-colors hover:text-[#FF3B44]">
                   Services
                 </a>
               </li>
               <li>
-                <a href="#gallery" className="transition-colors hover:text-[#E9CC6E]">
+                <a href="#gallery" className="transition-colors hover:text-[#FF3B44]">
                   Our Gallery
                 </a>
               </li>
               <li>
-                <a href="#contact" className="transition-colors hover:text-[#E9CC6E]">
+                <a href="#contact" className="transition-colors hover:text-[#FF3B44]">
                   Contact
                 </a>
               </li>
@@ -131,7 +135,7 @@ export function Footer({ onSelectService }: FooterProps) {
 
           {/* Services Quick Links */}
           <div className="md:col-span-3">
-            <h3 className="text-xs font-semibold tracking-[0.16em] text-[#F4F1EA] uppercase">
+            <h3 className="text-xs font-semibold tracking-[0.16em] text-white uppercase">
               Services
             </h3>
             <ul className="mt-4 grid grid-cols-1 gap-2 text-sm">
@@ -140,7 +144,7 @@ export function Footer({ onSelectService }: FooterProps) {
                   <button
                     type="button"
                     onClick={() => onSelectService(service)}
-                    className="text-left transition-colors hover:text-[#E9CC6E] cursor-pointer"
+                    className="text-left transition-colors hover:text-[#FF3B44] cursor-pointer"
                   >
                     {service.name}
                   </button>
@@ -151,7 +155,7 @@ export function Footer({ onSelectService }: FooterProps) {
 
           {/* Contact Information */}
           <div className="md:col-span-3">
-            <h3 className="text-xs font-semibold tracking-[0.16em] text-[#F4F1EA] uppercase">
+            <h3 className="text-xs font-semibold tracking-[0.16em] text-white uppercase">
               Studio Contact
             </h3>
             <div className="mt-4 space-y-3 text-sm">
@@ -159,7 +163,7 @@ export function Footer({ onSelectService }: FooterProps) {
               <p>
                 <a
                   href={STUDIO_INFO.phoneHref}
-                  className="font-mono text-[#E9CC6E] tabular-nums hover:underline"
+                  className="font-mono text-[#FF3B44] tabular-nums hover:underline"
                 >
                   {STUDIO_INFO.phoneDisplay}
                 </a>
@@ -169,7 +173,7 @@ export function Footer({ onSelectService }: FooterProps) {
                   href={STUDIO_INFO.mapsDirectionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs font-medium text-[#D4D0C8] underline underline-offset-4 hover:text-[#E9CC6E]"
+                  className="text-xs font-medium text-[#D4D4D8] underline underline-offset-4 hover:text-[#FF3B44]"
                 >
                   View Studio Directions
                 </a>

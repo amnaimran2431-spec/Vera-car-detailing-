@@ -1,23 +1,22 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --color-obsidian: #070708;
-  --color-charcoal: #111114;
-  --color-charcoal-elevated: #17171b;
-  --color-gold: #d4af37;
-  --color-gold-light: #e9cc6e;
-  --color-gold-dark: #9c7b1e;
-  --color-ivory: #f4f1ea;
+  --color-obsidian: #050506;
+  --color-charcoal: #0e0e11;
+  --color-charcoal-elevated: #151519;
+  --color-crimson: #e11d24;
+  --color-crimson-bright: #ff3b44;
+  --color-crimson-dark: #991117;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: #070708;
-    color: #f4f1ea;
+    background-color: #050506;
+    color: #ffffff;
     scroll-behavior: smooth;
   }
 
@@ -29,16 +28,16 @@
   }
 }
 
-/* Luxury metallic gold text shimmer */
-.text-gold-gradient {
-  background: linear-gradient(115deg, #b88c24 0%, #f5df96 35%, #d4af37 65%, #f5df96 100%);
+/* Racing crimson metallic text shimmer */
+.text-crimson-gradient {
+  background: linear-gradient(115deg, #b91c1c 0%, #ff4750 38%, #e11d24 68%, #ff4750 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-@keyframes gold-shimmer {
+@keyframes crimson-shimmer {
   0% {
     background-position: 0% 50%;
   }
@@ -50,20 +49,20 @@
   }
 }
 
-.animate-gold-shimmer {
-  animation: gold-shimmer 7s ease-in-out infinite;
+.animate-crimson-shimmer {
+  animation: crimson-shimmer 6s ease-in-out infinite;
 }
 
-/* Subtle ambient studio floating dust motes */
+/* Subtle ambient studio floating motes */
 @keyframes float-particle {
   0%,
   100% {
     transform: translate3d(0, 0, 0);
-    opacity: 0.2;
+    opacity: 0.25;
   }
   50% {
     transform: translate3d(8px, -18px, 0);
-    opacity: 0.6;
+    opacity: 0.7;
   }
 }
 
@@ -72,12 +71,11 @@
   animation-delay: var(--delay, 0s);
 }
 
-/* Reduced motion compliance */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  .animate-gold-shimmer,
+  .animate-crimson-shimmer,
   .studio-particle {
     animation: none !important;
   }

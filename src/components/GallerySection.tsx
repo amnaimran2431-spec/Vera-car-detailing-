@@ -48,17 +48,17 @@ export function GallerySection() {
   return (
     <section
       id="gallery"
-      className="relative border-t border-white/10 bg-[#070708] py-20 sm:py-28"
+      className="relative border-t border-white/10 bg-[#050506] py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header & Filter */}
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium tracking-[0.2em] text-[#D4AF37] uppercase">
+            <p className="text-xs font-semibold tracking-[0.2em] text-[#FF2E38] uppercase">
               Studio Portfolio
             </p>
             <h2
-              className="mt-3 font-display text-3xl font-semibold leading-[1.08] tracking-tight text-[#F4F1EA] sm:text-5xl"
+              className="mt-3 font-display text-3xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl"
               style={{ textWrap: 'balance' }}
             >
               Our Gallery
@@ -71,7 +71,7 @@ export function GallerySection() {
           <div
             role="group"
             aria-label="Filter gallery images"
-            className="flex flex-wrap items-center gap-1 rounded-lg border border-white/10 bg-[#111114] p-1"
+            className="flex flex-wrap items-center gap-1 rounded-lg border border-white/10 bg-[#0E0E11] p-1"
           >
             {GALLERY_CATEGORIES.map((category) => (
               <button
@@ -80,8 +80,8 @@ export function GallerySection() {
                 onClick={() => setSelectedCategory(category)}
                 className={`min-h-[36px] rounded-md px-3 py-1.5 text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                   selectedCategory === category
-                    ? 'bg-[#D4AF37] text-[#070708] font-semibold'
-                    : 'text-[#A1A1AA] hover:text-[#F4F1EA]'
+                    ? 'bg-[#E11D24] text-white font-semibold'
+                    : 'text-[#A1A1AA] hover:text-white'
                 }`}
               >
                 {category === 'All' ? 'All Work' : category}
@@ -101,7 +101,7 @@ export function GallerySection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.5, delay: Math.min(idx * 0.05, 0.2) }}
-              className={`group relative flex min-h-[260px] w-full overflow-hidden rounded-lg border border-white/10 bg-[#111114] text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] ${
+              className={`group relative flex min-h-[260px] w-full overflow-hidden rounded-lg border border-white/10 bg-[#0E0E11] text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E11D24] ${
                 selectedCategory === 'All' ? item.spanClass : 'md:col-span-1 md:row-span-1'
               }`}
             >
@@ -114,21 +114,21 @@ export function GallerySection() {
                 } transition-transform duration-700 group-hover:scale-105`}
               />
 
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#070708]/90 via-[#070708]/25 to-transparent opacity-85 transition-opacity duration-300 group-hover:opacity-95" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#050506]/92 via-[#050506]/25 to-transparent opacity-85 transition-opacity duration-300 group-hover:opacity-95" />
 
               <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5">
                 <div>
-                  <p className="text-[11px] font-medium tracking-[0.14em] text-[#E9CC6E] uppercase">
+                  <p className="text-[11px] font-semibold tracking-[0.14em] text-[#FF3B44] uppercase">
                     {item.category}
                   </p>
-                  <h3 className="mt-1 font-display text-xl font-semibold text-[#F4F1EA] sm:text-2xl">
+                  <h3 className="mt-1 font-display text-xl font-bold text-white sm:text-2xl">
                     {item.title}
                   </h3>
-                  <p className="mt-1 line-clamp-2 max-w-md text-xs text-[#C4C0B8]">
+                  <p className="mt-1 line-clamp-2 max-w-md text-xs text-[#D4D4D8]">
                     {item.caption}
                   </p>
                 </div>
-                <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-white/20 bg-[#070708]/75 text-[#E9CC6E] transition-colors group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#070708]">
+                <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-white/20 bg-[#050506]/80 text-white transition-colors group-hover:border-[#E11D24] group-hover:bg-[#E11D24]">
                   <Expand className="h-4 w-4" />
                 </span>
               </div>
@@ -148,14 +148,14 @@ export function GallerySection() {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-5xl overflow-hidden rounded-lg border border-white/15 bg-[#111114] shadow-2xl"
+            className="relative w-full max-w-5xl overflow-hidden rounded-lg border border-white/15 bg-[#0E0E11] shadow-2xl"
           >
             <div className="flex items-center justify-between border-b border-white/10 px-5 py-3.5">
               <div>
-                <p className="text-[11px] font-medium tracking-[0.16em] text-[#D4AF37] uppercase">
+                <p className="text-[11px] font-semibold tracking-[0.16em] text-[#FF3B44] uppercase">
                   {lightboxItem.category}
                 </p>
-                <h3 className="font-display text-xl font-semibold text-[#F4F1EA]">
+                <h3 className="font-display text-xl font-bold text-white">
                   {lightboxItem.title}
                 </h3>
               </div>
@@ -163,13 +163,13 @@ export function GallerySection() {
                 type="button"
                 onClick={() => setLightboxItem(null)}
                 aria-label="Close gallery preview"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 text-[#D4D0C8] transition-colors hover:border-[#D4AF37] hover:text-[#E9CC6E] cursor-pointer"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 text-[#D4D4D8] transition-colors hover:border-[#E11D24] hover:text-[#FF3B44] cursor-pointer"
               >
                 <X className="h-4 w-4" />
               </button>
             </div>
 
-            <div className="relative aspect-[16/9] w-full bg-[#070708]">
+            <div className="relative aspect-[16/9] w-full bg-[#050506]">
               <StudioImage
                 src={lightboxItem.image}
                 alt={lightboxItem.title}
@@ -186,7 +186,7 @@ export function GallerySection() {
                         (currentIndex - 1 + filteredItems.length) % filteredItems.length;
                       setLightboxItem(filteredItems[prevIdx]);
                     }}
-                    className="absolute top-1/2 left-3 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-[#070708]/80 text-[#F4F1EA] transition-colors hover:border-[#D4AF37] hover:text-[#E9CC6E] cursor-pointer"
+                    className="absolute top-1/2 left-3 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-[#050506]/80 text-white transition-colors hover:border-[#E11D24] hover:bg-[#E11D24] cursor-pointer"
                   >
                     <ChevronLeft className="h-5 w-5" />
                   </button>
@@ -197,7 +197,7 @@ export function GallerySection() {
                       const nextIdx = (currentIndex + 1) % filteredItems.length;
                       setLightboxItem(filteredItems[nextIdx]);
                     }}
-                    className="absolute top-1/2 right-3 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-[#070708]/80 text-[#F4F1EA] transition-colors hover:border-[#D4AF37] hover:text-[#E9CC6E] cursor-pointer"
+                    className="absolute top-1/2 right-3 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-[#050506]/80 text-white transition-colors hover:border-[#E11D24] hover:bg-[#E11D24] cursor-pointer"
                   >
                     <ChevronRight className="h-5 w-5" />
                   </button>
@@ -206,7 +206,7 @@ export function GallerySection() {
             </div>
 
             <div className="border-t border-white/10 px-5 py-3.5">
-              <p className="text-sm text-[#C4C0B8]">{lightboxItem.caption}</p>
+              <p className="text-sm text-[#D4D4D8]">{lightboxItem.caption}</p>
             </div>
           </div>
         </div>

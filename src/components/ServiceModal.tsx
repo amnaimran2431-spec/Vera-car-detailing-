@@ -37,7 +37,7 @@ export function ServiceModal({
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-lg border border-white/15 bg-[#111114] shadow-2xl"
+        className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-lg border border-white/15 bg-[#0E0E11] shadow-2xl"
       >
         {/* Top Image */}
         <div className="relative aspect-[16/8] w-full overflow-hidden">
@@ -47,12 +47,12 @@ export function ServiceModal({
             className="h-full w-full"
             imgClassName={service.imagePosition || 'object-center'}
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#111114] via-[#111114]/35 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0E0E11] via-[#0E0E11]/35 to-transparent" />
           <button
             type="button"
             onClick={onClose}
             aria-label="Close service details"
-            className="absolute top-4 right-4 inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/20 bg-[#070708]/80 text-[#F4F1EA] hover:border-[#D4AF37] hover:text-[#E9CC6E] cursor-pointer"
+            className="absolute top-4 right-4 inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/20 bg-[#050506]/85 text-white hover:border-[#E11D24] hover:text-[#FF3B44] cursor-pointer"
           >
             <X className="h-4 w-4" />
           </button>
@@ -61,33 +61,33 @@ export function ServiceModal({
         {/* Details */}
         <div className="p-6 sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="text-xs font-medium tracking-[0.16em] text-[#D4AF37] uppercase">
+            <p className="text-xs font-semibold tracking-[0.16em] text-[#FF2E38] uppercase">
               {service.index} · {service.category}
             </p>
-            <span className="font-mono text-xs font-medium text-[#E9CC6E] tabular-nums">
+            <span className="font-mono text-xs font-medium text-[#FF4750] tabular-nums">
               Investment: {price || service.defaultPrice}
             </span>
           </div>
 
-          <h3 className="mt-2 font-display text-3xl font-semibold text-[#F4F1EA]">
+          <h3 className="mt-2 font-display text-3xl font-bold text-white">
             {service.name}
           </h3>
 
-          <p className="mt-3 text-sm leading-relaxed text-[#C4C0B8] sm:text-base">
+          <p className="mt-3 text-sm leading-relaxed text-[#D4D4D8] sm:text-base">
             {service.fullDescription}
           </p>
 
           <div className="mt-6 border-t border-white/10 pt-5">
-            <h4 className="text-xs font-semibold tracking-[0.14em] text-[#F4F1EA] uppercase">
+            <h4 className="text-xs font-semibold tracking-[0.14em] text-white uppercase">
               Included Studio Process
             </h4>
             <ul className="mt-3 space-y-2.5">
               {service.deliverables.map((step) => (
                 <li
                   key={step}
-                  className="flex items-start gap-2.5 text-sm text-[#D4D0C8]"
+                  className="flex items-start gap-2.5 text-sm text-[#D4D4D8]"
                 >
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#D4AF37]" />
+                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#FF2E38]" />
                   <span>{step}</span>
                 </li>
               ))}
@@ -98,7 +98,7 @@ export function ServiceModal({
             <button
               type="button"
               onClick={() => onBookService(service)}
-              className="inline-flex min-h-[46px] flex-1 items-center justify-center gap-2 rounded-md bg-gradient-to-r from-[#C69B2B] via-[#E9CC6E] to-[#C69B2B] px-5 py-3 text-xs font-semibold tracking-[0.14em] text-[#070708] uppercase cursor-pointer"
+              className="inline-flex min-h-[46px] flex-1 items-center justify-center gap-2 rounded-md bg-[#E11D24] px-5 py-3 text-xs font-semibold tracking-[0.14em] text-white uppercase transition-colors hover:bg-[#FF2E38] cursor-pointer"
             >
               <CalendarCheck className="h-4 w-4" />
               Book This Service
@@ -109,7 +109,7 @@ export function ServiceModal({
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md border border-[#D4AF37]/50 bg-[#D4AF37]/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] text-[#E9CC6E] uppercase transition-colors hover:bg-[#D4AF37] hover:text-[#070708]"
+              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md border border-[#E11D24]/60 bg-[#E11D24]/10 px-5 py-3 text-xs font-semibold tracking-[0.12em] text-white uppercase transition-colors hover:bg-[#E11D24]"
             >
               <MessageCircle className="h-4 w-4" />
               WhatsApp Quote
